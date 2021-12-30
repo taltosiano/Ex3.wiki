@@ -2,7 +2,7 @@ Welcome to the Ex3 wiki!
 
 ## Performance analysis of our algorithms and comparing to our code in Ex2:
 
-# Ex3
+### Ex3 runTime
 |   |  1000 | 10000  | 
 | ------------ | ------------ | ------------ |
 |  center |  time to long |  --- | 
@@ -11,7 +11,7 @@ Welcome to the Ex3 wiki!
 | save |   88 ms |  979 ms | 
 | tsp |   243 ms | 2 sec 728 ms | 
 
-# Ex2
+### Ex2 runTime
 |   |  1000 | 10000  | 
 | ------------ | ------------ | ------------ | 
 |  center |  72 ms |  265 | 
@@ -19,3 +19,7 @@ Welcome to the Ex3 wiki!
 | load |   23 ms |  24 ms | 
 | save |   27 ms |  34 ms | 
 | tsp |   100 ms |  285 ms | 
+
+### example to check1
+
+
