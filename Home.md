@@ -20,6 +20,6 @@ Welcome to the Ex3 wiki!
 | save |   27 ms |  34 ms | 
 | tsp |   100 ms |  285 ms | 
 
-### example to check1
+
 
 
