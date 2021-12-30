@@ -19,5 +19,3 @@ Welcome to the Ex3 wiki!
 | load |   23 ms |  24 ms | 
 | save |   27 ms |  34 ms | 
 | tsp |   100 ms |  285 ms | 
-
-we can se that in python its took more time
